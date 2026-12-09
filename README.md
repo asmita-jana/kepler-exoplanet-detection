@@ -429,6 +429,8 @@ This project uses publicly available Kepler-labelled time-series data and open-s
 
 ## License
 
-The repository is currently unlicensed. If an open-source license is added, it will apply to the original project code and documentation, not automatically to the external dataset.
+The source code in this repository is licensed under the **MIT License**. You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the conditions of the MIT License.
 
-Please refer to the original Kaggle dataset page for its license and terms of use.
+See the [LICENSE](LICENSE) file for the full license text.
+
+**Note:** The Kepler labelled time-series dataset used in this project is provided separately and remains subject to its original license and terms of use. The MIT License in this repository does not change the dataset's licensing conditions.
