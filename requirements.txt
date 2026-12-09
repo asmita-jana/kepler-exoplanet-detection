@@ -1,0 +1,12 @@
+pip install -r requirements.txt
+
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+joblib
+jupyter
+
+python --version
+pip show numpy pandas matplotlib scikit-learn tensorflow joblib
